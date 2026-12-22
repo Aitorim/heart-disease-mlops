@@ -1,0 +1,23 @@
+{
+    "model_name": "LogisticRegression_Balanced",
+    "model_version": "v1",
+    "dataset_sha256": "6d2db9bce9b8181df4f149b4ed34d8873682e093026bcb52e86eae1e8b7fdd58",
+    "random_state": 42,
+    "test_size": 0.2,
+    "cv_folds": 5,
+    "features": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+    ]
+}
