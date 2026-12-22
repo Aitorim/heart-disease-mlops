@@ -309,33 +309,6 @@ Resultado de las pruebas realizadas: **6 superadas**.
 
 ## 16. Autores y responsabilidades
 
-""**Autores:**
+""**Autor:**
 
 - Aitor Illán
-- Sergio del Olmo
-
-**Reparto de responsabilidades:**
-
-**Aitor Illán:**
-- Análisis exploratorio de datos (EDA).
-- Limpieza y preparación del dataset.
-- Entrenamiento y comparación de modelos.
-- Validación cruzada y evaluación final.
-- Análisis de métricas y matriz de confusión.
-
-**Sergio del Olmo:**
-- Registro de experimentos mediante MLflow.
-- Implementación de inferencia batch.
-- Desarrollo de la API con FastAPI.
-- Monitorización de drift mediante Evidently.
-- Gestión de artefactos y metadatos.
-
-**Responsabilidades compartidas:**
-- Organización y mantenimiento del repositorio GitHub.
-- Pruebas automatizadas con Pytest.
-- Integración y revisión del sistema.
-- Elaboración de la documentación.
-- Preparación de la demostración final.
-
-Ambos integrantes conocen el funcionamiento general
-del proyecto y sus principales decisiones técnicas.
