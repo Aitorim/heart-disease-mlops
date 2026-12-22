@@ -1,0 +1,10 @@
+{
+    "reference_rows": 181,
+    "current_rows": 61,
+    "modified_column": "age",
+    "age_shift": 10.0,
+    "reference_age_mean": 54.67403314917127,
+    "current_age_mean": 64.18032786885246,
+    "html_report": "/content/heart-disease-mlops/results/drift_report_cli.html",
+    "json_report": "/content/heart-disease-mlops/results/drift_report_cli.json"
+}

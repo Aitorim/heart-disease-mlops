@@ -1,0 +1,6 @@
+age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak,slope,ca,thal,prediction,probability_positive,model_version
+59,1,4,138,271,0,2,182,0,0.0,1,0.0,3.0,0,0.23864513994800313,LogisticRegression_Balanced_v1
+66,1,4,160,228,0,2,138,0,2.3,1,0.0,6.0,1,0.6382198719654542,LogisticRegression_Balanced_v1
+51,0,3,130,256,0,2,149,0,0.5,1,0.0,3.0,0,0.025109131711158805,LogisticRegression_Balanced_v1
+34,1,1,118,182,0,2,174,0,0.0,1,0.0,3.0,0,0.03912429323890782,LogisticRegression_Balanced_v1
+54,1,3,150,232,0,2,165,0,1.6,1,0.0,7.0,0,0.34353134540616953,LogisticRegression_Balanced_v1

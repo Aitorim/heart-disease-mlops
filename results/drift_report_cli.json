@@ -1,0 +1,160 @@
+{
+    "metrics": [
+        {
+            "id": "15e89f895b482f9b84ba7274ed18a106",
+            "metric_name": "DriftedColumnsCount(drift_share=0.5)",
+            "config": {
+                "type": "evidently:metric_v2:DriftedColumnsCount",
+                "drift_share": 0.5
+            },
+            "value": {
+                "count": 3.0,
+                "share": 0.23076923076923078
+            }
+        },
+        {
+            "id": "1cf7e5c2a8eb2a62a2667e70ee06d259",
+            "metric_name": "ValueDrift(column=age,method=K-S p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "age",
+                "method": "K-S p_value",
+                "threshold": 0.05
+            },
+            "value": 1.5713466962061493e-07
+        },
+        {
+            "id": "d4c5e7fe0fe97bb0cd01c228f60ce55e",
+            "metric_name": "ValueDrift(column=trestbps,method=K-S p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "trestbps",
+                "method": "K-S p_value",
+                "threshold": 0.05
+            },
+            "value": 0.5103543098423262
+        },
+        {
+            "id": "72c9a18c269faca48d0eb3b2ccc6be3a",
+            "metric_name": "ValueDrift(column=chol,method=K-S p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "chol",
+                "method": "K-S p_value",
+                "threshold": 0.05
+            },
+            "value": 0.9822741420176708
+        },
+        {
+            "id": "a1adcf0cac5aaee940fe2d9831ca1f2f",
+            "metric_name": "ValueDrift(column=thalach,method=K-S p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "thalach",
+                "method": "K-S p_value",
+                "threshold": 0.05
+            },
+            "value": 0.5303364828125247
+        },
+        {
+            "id": "da767d8d2b14be0f144eee055307ffeb",
+            "metric_name": "ValueDrift(column=oldpeak,method=K-S p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "oldpeak",
+                "method": "K-S p_value",
+                "threshold": 0.05
+            },
+            "value": 0.9740774299108317
+        },
+        {
+            "id": "5f6973314c0f4d56383022adf2ed797a",
+            "metric_name": "ValueDrift(column=ca,method=chi-square p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "ca",
+                "method": "chi-square p_value",
+                "threshold": 0.05
+            },
+            "value": 0.023324058357183524
+        },
+        {
+            "id": "fb8e461605d4b4a70b1b33ce7d63a669",
+            "metric_name": "ValueDrift(column=thal,method=chi-square p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "thal",
+                "method": "chi-square p_value",
+                "threshold": 0.05
+            },
+            "value": 0.5778279455620968
+        },
+        {
+            "id": "0035077d83a7ff4006d92ad94db5827b",
+            "metric_name": "ValueDrift(column=sex,method=Z-test p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "sex",
+                "method": "Z-test p_value",
+                "threshold": 0.05
+            },
+            "value": 0.16107669981387973
+        },
+        {
+            "id": "f79d3be3a373ce76bae522c48d7ec816",
+            "metric_name": "ValueDrift(column=cp,method=chi-square p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "cp",
+                "method": "chi-square p_value",
+                "threshold": 0.05
+            },
+            "value": 0.7539621285426683
+        },
+        {
+            "id": "2a2a92e5694530fe7f74b2123637ec41",
+            "metric_name": "ValueDrift(column=fbs,method=Z-test p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "fbs",
+                "method": "Z-test p_value",
+                "threshold": 0.05
+            },
+            "value": 0.6200978522974847
+        },
+        {
+            "id": "c9fb0f3f2cbc5bfb17a63bbe0af82470",
+            "metric_name": "ValueDrift(column=restecg,method=chi-square p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "restecg",
+                "method": "chi-square p_value",
+                "threshold": 0.05
+            },
+            "value": 0.0017513443089059277
+        },
+        {
+            "id": "d02593fb5531a896cba88f8e763d1fcf",
+            "metric_name": "ValueDrift(column=exang,method=Z-test p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "exang",
+                "method": "Z-test p_value",
+                "threshold": 0.05
+            },
+            "value": 0.9781424663274139
+        },
+        {
+            "id": "97421eb236e54e8fe5597def5956d06e",
+            "metric_name": "ValueDrift(column=slope,method=chi-square p_value,threshold=0.05)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "slope",
+                "method": "chi-square p_value",
+                "threshold": 0.05
+            },
+            "value": 0.6470888320571654
+        }
+    ],
+    "tests": []
+}
