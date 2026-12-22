@@ -312,3 +312,15 @@ Resultado de las pruebas realizadas: **6 superadas**.
 ""**Autor:**
 
 - Aitor Illán
+  
+El proyecto comprende las siguientes actividades:
+
+Análisis exploratorio y preparación de datos.
+Entrenamiento y comparación de modelos de Machine Learning.
+Evaluación mediante validación cruzada.
+Registro de experimentos con MLflow.
+Desarrollo de inferencia batch.
+Implementación de una API con FastAPI.
+Monitorización de data drift mediante Evidently.
+Desarrollo de pruebas automatizadas.
+Documentación y preparación de la entrega.
