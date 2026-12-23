@@ -230,7 +230,7 @@ sin almacenar valores clínicos en el log.
 Iniciar el servidor:
 
 ```bash
-python -m uvicorn api:app --host 127.0.0.1 --port 8000
+python -m uvicorn api:app --host 127.0.0.1 --port 8000f
 ```
 
 Endpoints:
@@ -275,6 +275,9 @@ El cambio se introduce únicamente en una copia de los datos.
 
 Sin etiquetas reales del lote actual no puede medirse
 directamente una degradación predictiva.
+
+Evidently detectó cambios estadísticamente significativos en las variables age, ca y restecg. En total, 3 de las 13 variables predictoras presentaron drift (23,08 %). 
+Este porcentaje no alcanza el umbral del 50 % establecido para drift global. El experimento se realizó introduciendo artificialmente un desplazamiento de 10 años en age.
 
 Una alerta de drift no justifica reentrenar automáticamente.
 
