@@ -323,7 +323,11 @@ Entrenamiento y comparación de modelos de Machine Learning.
 Evaluación mediante validación cruzada.
 Registro de experimentos con MLflow.
 Desarrollo de inferencia batch.
-Implementación de una API con FastAPI.
 Monitorización de data drift mediante Evidently.
 Desarrollo de pruebas automatizadas.
 Documentación y preparación de la entrega.
+
+## Documentación final
+
+- Entrega_Final_Heart_Disease_MLOps_Aitor_Illan_Corregida.pdf
+- Demo_Heart_Disease_MLOps_Aitor_Illan_Actualizada.pdfmentación de una API con FastAPI.
